@@ -9,6 +9,8 @@ these waves between wave types and animals.
 
 ## Pipeline
 
+![pipeline](images/pipeline.png)
+
 For every HVS episode (`main_pipeline.m`):
 
 1. Preprocessing (`preprocessEpisode`): bad channels are detected on the whole array and
@@ -28,6 +30,15 @@ For every HVS episode (`main_pipeline.m`):
 
 The real and suspicious tracks of all episodes of an animal are then merged into one table
 (`mergeSessions`).
+
+The tracking works on a model of the array in mm, so the gap between the hemispheres is part of
+the geometry and no track can jump over it. The quadrants are used for the wave types.
+
+![array](images/array.png)
+
+An example of the tracks found in one frame (simulated data):
+
+<p align="center"><img src="images/tracks.png" width="520"></p>
 
 ## Group level analysis
 
